@@ -1,0 +1,14 @@
+101|Harry Potter and the Philosopher's Stone|J.K. Rowling|Fiction|5|5|0
+102|Introduction to Algorithms|Cormen et al.|Technology|3|3|0
+103|A Brief History of Time|Stephen Hawking|Science|4|4|0
+104|1984|George Orwell|Fiction|3|3|0
+105|The Great Gatsby|F. Scott Fitzgerald|Literature|4|4|0
+106|Sapiens|Yuval Noah Harari|History|5|5|0
+9|DSA|XYZ|Technology|50|50|0
+101|ncnh|123|Technology|5|5|0
+101|Harry Potter and the Philosopher's Stone|J.K. Rowling|Fiction|5|5|0
+102|Introduction to Algorithms|Cormen et al.|Technology|3|3|0
+103|A Brief History of Time|Stephen Hawking|Science|4|4|0
+104|1984|George Orwell|Fiction|3|3|0
+105|The Great Gatsby|F. Scott Fitzgerald|Literature|4|4|0
+106|Sapiens|Yuval Noah Harari|History|5|5|0
